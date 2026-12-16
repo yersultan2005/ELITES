@@ -226,6 +226,77 @@ button{font:inherit;color:inherit}
 .in1 b{display:block;font-size:28px;font-weight:900;color:var(--cy);line-height:1.05}
 .in1 span{display:block;margin-top:8px;font-size:13.5px;color:var(--soft);line-height:1.5}
 
+
+/* ЖАЛПЫ ЭЛИТА */
+.tot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+@media(max-width:900px){.tot{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rg{position:relative;padding:20px 14px 18px;border-radius:26px;background:var(--panel);border:1px solid var(--line);text-align:center;overflow:hidden}
+.rg svg{width:min(150px,100%);aspect-ratio:1;transform:rotate(-90deg);overflow:visible}
+.rg .arc{transition:stroke-dashoffset 2s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 0 8px var(--rc))}
+.rg .val{position:absolute;left:0;right:0;top:calc(20px + min(75px,25%));transform:translateY(-50%);font-size:clamp(24px,3.6vw,32px);font-weight:900;font-variant-numeric:tabular-nums;color:var(--rc)}
+.rg b{display:block;margin-top:10px;font-size:15px;font-weight:800}
+.rg small{display:block;margin-top:4px;font-size:12px;color:var(--soft);line-height:1.4}
+.waf{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px;margin-top:6px}
+.waf i{aspect-ratio:1;border-radius:4px;background:var(--panel2);border:1px solid var(--line);transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1),background .3s}
+.waf.in i{transform:scale(1)}
+.waf i.w{background:#F76478;border-color:#F76478;box-shadow:0 0 10px rgba(247,100,120,.6)}
+.waf i.m{background:color-mix(in srgb,#60A5FA 55%,transparent);border-color:transparent}
+.wl{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--soft)}
+.wl span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px;background:var(--c)}
+.big2{font-size:clamp(54px,10vw,96px);line-height:.9;font-weight:900;letter-spacing:-2px;background:linear-gradient(135deg,#FFD0B0,#F07436 50%,#F76478);-webkit-background-clip:text;background-clip:text;color:transparent}
+.scale{position:relative;height:16px;margin:22px 0 8px;border-radius:99px;background:linear-gradient(90deg,#4ADE80,#2DD4BF,#FFC857,#F07436,#F76478,#B06BE0)}
+.scale .pin{position:absolute;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center}
+.scale .pin i{width:24px;height:24px;border-radius:50%;background:var(--bg);border:4px solid #fff;box-shadow:0 0 14px rgba(255,255,255,.6);transform:scale(0);transition:transform .6s cubic-bezier(.3,1.7,.5,1)}
+.scale .pin span{position:absolute;bottom:22px;white-space:nowrap;font-size:11.5px;font-weight:800;padding:4px 8px;border-radius:8px;background:var(--panel);border:1px solid var(--line);opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+.scale .pin.lo span{bottom:auto;top:22px}
+.scale.in .pin i{transform:scale(1)}.scale.in .pin span{opacity:1;transform:none}
+.scl{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-top:30px}
+.lb2{display:grid;gap:10px}
+.lb2 .r{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--panel2);border:1px solid var(--line);opacity:0;transform:translateX(-20px);transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.in .lb2 .r,.lb2.in .r{opacity:1;transform:none}
+.lb2 .md{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:color-mix(in srgb,var(--c) 22%,transparent)}
+.lb2 b{display:block;font-size:14.5px}.lb2 small{display:block;color:var(--soft);font-size:12px;margin-top:2px}
+.lb2 .n{margin-left:auto;font-size:20px;font-weight:900;color:var(--c);white-space:nowrap}
+
+/* ОРБИТА */
+.orb{position:relative;width:min(520px,92vw);aspect-ratio:1;margin:30px auto 0;display:grid;place-items:center}
+.orb .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed var(--line);animation:spin 60s linear infinite}
+.orb .ring.r2{inset:16%;animation-duration:40s;animation-direction:reverse;border-style:dotted}
+.orb .core{position:relative;width:38%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;align-content:center;text-align:center;background:radial-gradient(circle at 35% 30%,rgba(255,178,127,.35),rgba(240,116,54,.12) 60%,transparent 75%);border:1px solid var(--line);box-shadow:0 0 80px rgba(240,116,54,.35),inset 0 0 40px rgba(240,116,54,.2);animation:breath 4s ease-in-out infinite}
+@keyframes breath{50%{box-shadow:0 0 120px rgba(240,116,54,.55),inset 0 0 50px rgba(240,116,54,.3)}}
+.orb .core b{font-size:clamp(34px,7vw,56px);font-weight:900;line-height:1}
+.orb .core span{font-size:12px;color:var(--soft);margin-top:4px}
+.orb .sat{position:absolute;inset:0;animation:spin 36s linear infinite}
+.orb .p{all:unset;box-sizing:border-box;cursor:pointer;position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:20px;display:grid;place-items:center;font-size:28px;background:var(--panel);border:1px solid var(--c);box-shadow:0 0 24px color-mix(in srgb,var(--c) 50%,transparent)}
+.orb .p{animation:spin 36s linear infinite reverse}
+.orb .p:hover{background:color-mix(in srgb,var(--c) 30%,var(--panel))}
+.orb .p:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.orb .p em{position:absolute;top:100%;margin-top:6px;left:50%;transform:translateX(-50%);font-style:normal;font-size:10.5px;font-weight:800;white-space:nowrap;color:var(--soft)}
+@media(max-width:560px){.orb .p{width:50px;height:50px;margin:-25px 0 0 -25px;font-size:22px;border-radius:15px}.orb .p em{display:none}}
+
+/* ПЕРДЕ, ҰШҚЫН, МАГНИТ */
+.cur{position:fixed;inset:0;z-index:80;pointer-events:none;display:grid;grid-template-columns:repeat(6,1fr)}
+.cur i{background:linear-gradient(180deg,#F07436,#F76478);transform:scaleY(0);transform-origin:top}
+.cur.go i{animation:cur .9s cubic-bezier(.7,0,.3,1) forwards}
+@keyframes cur{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.spk{position:fixed;z-index:70;pointer-events:none;width:8px;height:8px;border-radius:50%;background:var(--sc,#F9AE85);box-shadow:0 0 10px var(--sc,#F9AE85);animation:spk .9s ease-out forwards}
+@keyframes spk{to{transform:translate(var(--dx),var(--dy)) scale(0);opacity:0}}
+.trail{position:fixed;z-index:70;pointer-events:none;width:6px;height:6px;border-radius:50%;background:#FFB27F;box-shadow:0 0 8px #F07436;transform:translate(-50%,-50%);animation:tr .7s ease-out forwards}
+@keyframes tr{to{transform:translate(-50%,-50%) scale(0);opacity:0}}
+.h2.rv em{background-size:200% 100%;animation:shine 6s linear infinite}
+.eyebrow.rv::before{width:0;transition:width .9s cubic-bezier(.2,.8,.2,1) .2s}
+.eyebrow.rv.in::before{width:22px}
+.st:hover,.rg:hover,.card:hover{border-color:color-mix(in srgb,var(--cy) 60%,var(--line))}
+.card::before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(240,116,54,.35) 80%,transparent 90%);animation:spin 8s linear infinite;opacity:0;transition:opacity .4s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card>*{position:relative}
+.card::after{content:"";position:absolute;inset:1px;border-radius:25px;background:var(--panel);z-index:0;pointer-events:none}
+[data-theme=light] .card::after{background:#fff}
+.card>*{z-index:1}
+.ci:hover,.chh .ic:hover{animation:wig .6s}
+@keyframes wig{25%{transform:rotate(-12deg) scale(1.1)}50%{transform:rotate(10deg) scale(1.1)}75%{transform:rotate(-6deg)}}
+.float{position:fixed;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(40px);opacity:.5}
+
 /* төменгі мәзір */
 .tabs{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:35;display:flex;gap:4px;padding:6px;border-radius:26px;background:var(--top);border:1px solid var(--line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 14px 40px rgba(0,0,0,.4);width:min(480px,calc(100% - 24px))}
 .tab{all:unset;box-sizing:border-box;cursor:pointer;flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 6px 7px;border-radius:20px;font-size:12px;font-weight:700;color:var(--soft);transition:color .2s,background .2s}
@@ -271,7 +342,22 @@ button{font:inherit;color:inherit}
         <div class="st rv"><b data-n="73">0</b><span>ең үлкен тұлғаның жасы</span></div>
       </div>
     </div>
+    <div class="orb rv" id="orb"><div class="ring"></div><div class="ring r2"></div><div class="core"><b data-n="144">0</b><span>позиция · 7 санат</span></div><div class="sat" id="sat"></div></div>
     <div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+    <div class="sec" id="zhalpy">
+      <span class="eyebrow rv">Жалпы элита</span>
+      <h2 class="h2 rv">Барлық санат <em>бірге</em>: элитаның ортақ портреті</h2>
+      <p class="lead rv">7 санаттың деректерін біріктіріп есептедім. Үлестер — дерегі бар санаттардағы позициялар бойынша (кейбір тұлға екі санатта да бар, мысалы, Д. Еспаева мен А. Дадебай).</p>
+      <div class="tot" id="tot"></div>
+      <div class="g2" style="margin-top:16px">
+        <div class="card rv"><h3>Әр 100 элита өкілінің ішінде</h3><p class="cs">Жыныстық құрамы белгілі 132 позиция бойынша</p><div class="big2"><span data-n="8">0</span>,3%</div><p class="cs" style="margin:6px 0 0">әйел — 100 адамның шамамен 8-і ғана</p><div class="waf" id="waf"></div><div class="wl"><span style="--c:#F76478">Әйел · 11</span><span style="--c:#60A5FA">Ер адам · 121</span></div></div>
+        <div class="card rv"><h3>Орташа жас</h3><p class="cs">Орташа жасы белгілі 5 санат, 110 тұлға бойынша</p><div class="big2"><span data-n="52">0</span>,1 <small style="font-size:.35em;letter-spacing:0">жас</small></div><div class="scale" id="scale"></div><div class="scl"><span>35 жас</span><span>75 жас</span></div>
+          <div class="lb2" style="margin-top:16px"><div class="r" style="--c:#4ADE80;transition-delay:.2s"><span class="md">🐣</span><span><b>Нариман Әбсаметов</b><small>Ең жас · Ұлттық компания басшысы</small></span><span class="n">38</span></div><div class="r" style="--c:#F7A85D;transition-delay:.35s"><span class="md">🦉</span><span><b>Қасым-Жомарт Тоқаев</b><small>Ең үлкен · Президент, ҚК төрағасы</small></span><span class="n">73</span></div></div></div>
+        <div class="card rv"><h3>Рекордтар</h3><p class="cs">Бүкіл элита бойынша ең-ең</p><div class="lb2" id="rec"></div></div>
+        <div class="card rv"><h3>Санаттар рейтингі</h3><p class="cs">Әр көрсеткіш бойынша көшбасшы санат</p><div class="lb2" id="lead"></div></div>
+      </div>
+    </div>
 
     <div class="sec" id="bolimder">
       <span class="eyebrow rv">Бөлімдер</span>
@@ -362,6 +448,61 @@ const donut = (rows, ctr, sub, o = {}) => {
   return `<div class="donut"><div class="dwrap"><svg viewBox="0 0 170 170" aria-hidden="true"><circle cx="85" cy="85" r="${R}" fill="none" stroke="var(--panel2)" stroke-width="22"/>${segs}</svg><div class="ctr"><b>${ctr}</b><span>${esc(sub)}</span></div></div><div class="lg">${rows.map((r, i) => `<div><i style="background:${r[2] || PAL[i % PAL.length]}"></i><span>${esc(r[0])}</span><b>${o.f ? o.f(r[1], tot) : r[1]}</b></div>`).join("")}</div></div>`;
 };
 
+
+/* ЖАЛПЫ ЭЛИТА */
+(() => {
+  const T = [["8,3%", 8.3, "Әйелдер үлесі", "11 / 132 позиция", "#F76478"], ["78%", 78.0, "Гуманитарлық білім", "103 / 132 позиция", "#F07436"], ["97,7%", 97.7, "Қазақ ұлты", "127 / 130 позиция", "#FFC857"], ["69,3%", 69.3, "Ағылшын тілін біледі", "95 / 137 позиция", "#2DD4BF"]];
+  const L = 2 * Math.PI * 64;
+  G("tot").innerHTML = T.map((t, k) => `<div class="rg rv" style="--rc:${t[4]};transition-delay:${k * 90}ms"><svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="64" fill="none" stroke="var(--panel2)" stroke-width="12"/><circle class="arc" cx="75" cy="75" r="64" fill="none" stroke="${t[4]}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-o="${L * (1 - t[1] / 100)}"/></svg><div class="val" data-pct="${t[1]}">0</div><b>${t[2]}</b><small>${t[3]}</small></div>`).join("");
+  G("waf").innerHTML = Array.from({ length: 100 }, (_, k) => `<i class="${k < 8 ? "w" : "m"}" style="transition-delay:${(k * 12)}ms"></i>`).join("");
+  const pins = [["Ұлттық комп. 45,6", 45.6, "#4ADE80"], ["Әкімдер 52,2", 52.2, "#F07436", 1], ["Елшілер 52,5", 52.5, "#2DD4BF"], ["Құрылтай 54,3", 54.3, "#FFC857", 1], ["ҚК 54,8", 54.75, "#60A5FA"]];
+  G("scale").innerHTML = pins.map((p, k) => `<span class="pin" title="${p[0]}" style="left:${((p[1] - 35) / 40) * 100}%"><i style="border-color:${p[2]};transition-delay:${0.3 + k * 0.15}s"></i></span>`).join("");
+  G("scale").nextElementSibling.insertAdjacentHTML("afterend", `<div class="wl" style="margin-top:12px">${pins.map((p) => `<span style="--c:${p[2]}">${p[0]}</span>`).join("")}</div>`);
+  G("rec").innerHTML = [["🗣", "Саясат Нұрбек", "Ең көп тіл · министр", "9 тіл", "#B06BE0"], ["🌍", "Елшілер", "Ең көп адам · 93,2%-ы ағылшынша", "59", "#2DD4BF"], ["🎙", "Құрылтай спикерлері", "Әйелдер үлесі ең жоғары", "50%", "#FFC857"], ["🏛", "Облыс әкімдері", "Бірде-бір әйел жоқ", "0%", "#F07436"], ["🛡", "Қауіпсіздік Кеңесі", "Ең үлкен орташа жас", "54,8", "#60A5FA"]].map((r, k) => `<div class="r" style="--c:${r[4]};transition-delay:${0.1 + k * 0.12}s"><span class="md">${r[0]}</span><span><b>${r[1]}</b><small>${r[2]}</small></span><span class="n">${r[3]}</span></div>`).join("");
+  G("lead").innerHTML = [["🎓", "Ең гуманитарлық", "Елшілер · 91,5%", "#2DD4BF"], ["🛠", "Ең техникалық", "Қауіпсіздік Кеңесі · 47,4%", "#60A5FA"], ["🧒", "Ең жас санат", "Ұлттық компаниялар · 45,6", "#4ADE80"], ["🇰🇿", "Қазақ ұлты — 100%", "Әкімдер, Үкімет, Партия, Құрылтай", "#FFC857"], ["🌐", "Ең полиглот санат", "Елшілер · 3,97 тіл", "#B06BE0"]].map((r, k) => `<div class="r" style="--c:${r[3]};transition-delay:${0.1 + k * 0.12}s"><span class="md">${r[0]}</span><span><b>${r[1]}</b><small>${r[2]}</small></span></div>`).join("");
+  const sat = G("sat"), n = CATS.length;
+  sat.innerHTML = CATS.map((c, k) => { const a = (k / n) * 2 * Math.PI - Math.PI / 2, R = 44; return `<button type="button" class="p" data-id="${c.id}" aria-label="${esc(c.name)}" style="--c:${c.col};left:${50 + R * Math.cos(a)}%;top:${50 + R * Math.sin(a)}%"><span>${c.icon}</span><em>${esc(c.name.split(" ")[0])}</em></button>`; }).join("");
+  sat.querySelectorAll(".p").forEach((b) => (b.onclick = (e) => { burst(e.clientX, e.clientY, b.style.getPropertyValue("--c")); location.hash = b.dataset.id; }));
+})();
+
+/* ҰШҚЫН жарылысы */
+function burst(x, y, col) {
+  if (RM) return;
+  for (let k = 0; k < 18; k++) { const s = document.createElement("span"), a = (k / 18) * 6.283, d = 40 + Math.random() * 60; s.className = "spk"; s.style.cssText = `left:${x - 4}px;top:${y - 4}px;--dx:${Math.cos(a) * d}px;--dy:${Math.sin(a) * d}px;--sc:${col || ["#FFB27F", "#F76478", "#FFC857", "#B06BE0"][k % 4]}`; document.body.appendChild(s); setTimeout(() => s.remove(), 950); }
+}
+/* бет ауысқандағы перде */
+let curT = 0;
+function curtain() {
+  if (RM || Date.now() - curT < 900) return; curT = Date.now();
+  const c = document.createElement("div"); c.className = "cur"; c.innerHTML = Array.from({ length: 6 }, (_, k) => `<i style="animation-delay:${k * 0.05}s"></i>`).join("");
+  document.body.appendChild(c); requestAnimationFrame(() => c.classList.add("go")); setTimeout(() => c.remove(), 1300);
+}
+/* тінтуір ізі */
+let lastT = 0;
+document.addEventListener("pointermove", (e) => {
+  if (RM || e.pointerType !== "mouse") return; const now = performance.now(); if (now - lastT < 28) return; lastT = now;
+  const t = document.createElement("span"); t.className = "trail"; t.style.left = e.clientX + "px"; t.style.top = e.clientY + "px"; document.body.appendChild(t); setTimeout(() => t.remove(), 720);
+});
+/* магнитті батырмалар */
+document.addEventListener("pointermove", (e) => {
+  if (RM || e.pointerType !== "mouse") return;
+  document.querySelectorAll(".btn").forEach((b) => { const r = b.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, dx = e.clientX - cx, dy = e.clientY - cy, d = Math.hypot(dx, dy); b.style.transform = d < 120 ? `translate(${dx * 0.18}px,${dy * 0.25}px)` : ""; });
+});
+/* басқанда ұшқын */
+document.addEventListener("click", (e) => { const b = e.target.closest && e.target.closest(".cat,.btn,.chip,.sl button"); if (b) burst(e.clientX, e.clientY, getComputedStyle(b).getPropertyValue("--c").trim() || null); });
+/* айналмалы шарлар (скролл параллакс) */
+(() => {
+  if (RM) return;
+  const F = [["#F07436", 260, 8, 18], ["#B06BE0", 220, 78, 55], ["#2DD4BF", 180, 18, 80], ["#F76478", 200, 85, 12]].map(([c, z, x, y]) => { const d = document.createElement("div"); d.className = "float"; d.style.cssText = `background:${c};width:${z}px;height:${z}px;left:${x}%;top:${y}%`; document.body.appendChild(d); return d; });
+  addEventListener("scroll", () => { const y = scrollY; F.forEach((d, k) => (d.style.transform = `translateY(${-y * (0.08 + k * 0.05)}px) rotate(${y * 0.02}deg)`)); }, { passive: true });
+})();
+/* пайыз санауыш */
+function pctCount(el) {
+  if (el.dataset.done) return; el.dataset.done = 1; const t = +el.dataset.pct, t0 = performance.now();
+  const st = (now) => { const p = Math.min(1, (now - t0) / 1800), e = 1 - Math.pow(1 - p, 4); el.textContent = fmt(t * e) + "%"; if (p < 1) requestAnimationFrame(st); };
+  if (RM) el.textContent = fmt(t) + "%"; else requestAnimationFrame(st);
+}
+
 /* салыстыру (басты бет) */
 (() => {
   const nm = (c) => c.name.replace("Ұлттық компаниялар басшылары", "Ұлттық компаниялар");
@@ -445,7 +586,7 @@ function drawCat(c) {
 let CUR = null;
 function route() {
   const id = location.hash.slice(1), c = BY[id];
-  if (c) { CUR = id; drawCat(c); G("vHome").classList.remove("on"); const v = G("vCat"); v.classList.remove("on"); void v.offsetWidth; v.classList.add("on"); window.scrollTo(0, 0); setTab("cats"); }
+  if (c) { if (CUR !== id) curtain(); CUR = id; drawCat(c); G("vHome").classList.remove("on"); const v = G("vCat"); v.classList.remove("on"); void v.offsetWidth; v.classList.add("on"); window.scrollTo(0, 0); setTab("cats"); }
   else if (id === "bolimder" || id === "salystyru") { showHome(); requestAnimationFrame(() => G(id).scrollIntoView({ behavior: "smooth" })); setTab(id === "bolimder" ? "cats" : "cmp"); }
   else { showHome(); window.scrollTo(0, 0); setTab("home"); }
   document.title = c ? c.name + " · ELITES" : "ELITES · Қазақстанның саяси элитасы";
@@ -471,12 +612,14 @@ const fire = (el) => {
   el.querySelectorAll(".vb i[data-h]").forEach((i) => (i.style.height = Math.max(4, +i.dataset.h) + "%"));
   el.querySelectorAll(".vb").forEach((v) => v.classList.add("in"));
   el.querySelectorAll("circle.s[data-d]").forEach((c) => c.setAttribute("stroke-dasharray", c.dataset.d));
-  el.querySelectorAll(".eot,.agebar").forEach((x) => x.classList.add("in"));
+  el.querySelectorAll(".eot,.agebar,.waf,.scale,.lb2").forEach((x) => x.classList.add("in"));
+  el.querySelectorAll(".arc[data-o]").forEach((c) => c.setAttribute("stroke-dashoffset", c.dataset.o));
+  el.querySelectorAll("[data-pct]").forEach(pctCount);
   el.querySelectorAll("[data-n]").forEach(count);
   if (el.matches("[data-n]")) count(el);
 };
 const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { fire(e.target); io.unobserve(e.target); } }), { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
-function scan() { document.querySelectorAll(".view.on .rv:not(.in), .view.on .card:not(.in), .view.on .stats .st:not(.in)").forEach((el) => io.observe(el)); }
+function scan() { document.querySelectorAll(".view.on .rv:not(.in), .view.on .card:not(.in), .view.on .stats .st:not(.in), .view.on .rg:not(.in)").forEach((el) => io.observe(el)); }
 
 /* тінтуір әсерлері: 3D қисаю, жарық, ripple */
 document.addEventListener("pointermove", (e) => {
